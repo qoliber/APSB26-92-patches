@@ -1,0 +1,5 @@
+# Original Adobe archives and their extracted monolithic patches (entitlement-gated,
+# not redistributed here — only the converted per-package patches are published)
+_zips/
+_extract/
+.DS_Store
